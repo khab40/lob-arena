@@ -17,7 +17,7 @@ dependencies = [
   "websockets>=15.0.1",
   "protobuf>=7.35.1",
   "grpcio>=1.82.1",
-  "pyarrow==25.0.0",
+  "pyarrow==26.0.1",
 ]
 
 [project.optional-dependencies]
